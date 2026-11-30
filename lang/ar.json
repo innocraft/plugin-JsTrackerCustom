@@ -1,1 +1,9 @@
-{}
+{
+    "JsTrackerCustom": {
+        "AddCustomJs": "إضافة شفرة JavaScript مخصصة إلى ملف piwik.js لديك",
+        "CustomJsAppliesToAllSites": "تُخزّن الشفرة التي تضيفها هنا في ملف متتبع JavaScript العام، ولذلك تُحمّل لجميع مواقعك. إذا أردت إضافة JavaScript لموقع واحد فقط، فنوصي باستخدام علامة HTML مخصص في Tag Manager بدلًا من ذلك.",
+        "DirectoryOrFileNotWritable": "لتتمكن من إضافة JavaScript مخصص، يجب أن يكون المجلد %1$s قابلًا للكتابة أو الملف %2$s قابلًا للكتابة.",
+        "FileNotWritable": "لتتمكن من إضافة JavaScript مخصص، يجب أن يكون الملف %1$s قابلًا للكتابة.",
+        "JsTrackerCustom": "JavaScript مخصص للمتتبع"
+    }
+}
