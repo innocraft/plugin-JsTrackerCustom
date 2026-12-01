@@ -1,1 +1,9 @@
-{}
+{
+    "JsTrackerCustom": {
+        "AddCustomJs": "הוספת קוד JavaScript מותאם לקובץ piwik.js שלכם",
+        "CustomJsAppliesToAllSites": "הקוד שנוסף כאן נשמר בקובץ רכיב המעקב הגלובלי ב-JavaScript ולכן נטען בכל האתרים שלכם. כדי להוסיף JavaScript לאתר יחיד בלבד, מומלץ להשתמש בתג HTML מותאם במנהל התגים.",
+        "DirectoryOrFileNotWritable": "כדי להוסיף קוד JavaScript מותאם, התיקייה %1$s או הקובץ %2$s צריכים להיות ניתנים לכתיבה.",
+        "FileNotWritable": "כדי להוסיף קוד JavaScript מותאם, הקובץ %1$s צריך להיות ניתן לכתיבה.",
+        "JsTrackerCustom": "קוד JavaScript מותאם לרכיב המעקב"
+    }
+}
