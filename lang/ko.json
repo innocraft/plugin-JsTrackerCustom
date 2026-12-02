@@ -1,6 +1,8 @@
 {
     "JsTrackerCustom": {
         "AddCustomJs": "piwik.js에 사용자 지정 JavaScript 코드 추가",
+        "CustomJsAppliesToAllSites": "여기에 추가한 코드는 전역 JavaScript 추적기 파일에 저장되므로 모든 사이트에서 로드됩니다. 한 사이트에만 JavaScript를 추가하려면 대신 태그 관리자의 사용자 지정 HTML 태그를 사용하는 것이 좋습니다.",
+        "DirectoryOrFileNotWritable": "사용자 지정 JavaScript를 추가하려면 디렉터리 %1$s 또는 파일 %2$s에 쓰기 권한이 있어야 합니다.",
         "FileNotWritable": "사용자 지정 JavaScript를 추가하려면 %1$s 파일에 쓸 수 있어야 합니다.",
         "JsTrackerCustom": "사용자 지정 추적기 JS"
     }

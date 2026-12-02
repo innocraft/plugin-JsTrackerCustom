@@ -1,6 +1,7 @@
 {
     "JsTrackerCustom": {
         "AddCustomJs": "Aggiungi codice JavaScript custom al tuo piwik.js",
+        "CustomJsAppliesToAllSites": "Il codice che aggiungi qui viene memorizzato nel file globale del tracker JavaScript e viene quindi caricato per tutti i tuoi siti. Se vuoi aggiungere JavaScript a un solo sito, ti consigliamo invece di utilizzare un tag HTML personalizzato in Tag Manager.",
         "DirectoryOrFileNotWritable": "Per poter aggiungere del JavaScript personalizzato, la directory %1$s deve essere scrivibile o deve essere scrivibile il file %2$s.",
         "FileNotWritable": "Per poter aggiungere codice JavaScript personalizzato, il file %1$s deve essere scrivibile.",
         "JsTrackerCustom": "Tracker JS personalizzato"
