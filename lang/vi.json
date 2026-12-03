@@ -1,1 +1,9 @@
-{}
+{
+    "JsTrackerCustom": {
+        "AddCustomJs": "Thêm mã JavaScript tùy chỉnh vào piwik.js",
+        "CustomJsAppliesToAllSites": "Mã bạn thêm tại đây được lưu trong tệp trình theo dõi JavaScript dùng chung, do đó được tải cho tất cả trang web của bạn. Nếu chỉ muốn thêm JavaScript cho một trang web, chúng tôi khuyến nghị dùng thẻ HTML tùy chỉnh trong Tag Manager.",
+        "DirectoryOrFileNotWritable": "Để có thể thêm JavaScript tùy chỉnh, thư mục %1$s cần có quyền ghi hoặc tệp %2$s cần có quyền ghi.",
+        "FileNotWritable": "Để có thể thêm JavaScript tùy chỉnh, tệp %1$s cần có quyền ghi.",
+        "JsTrackerCustom": "JS theo dõi tùy chỉnh"
+    }
+}
