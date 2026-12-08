@@ -1,1 +1,9 @@
-{}
+{
+    "JsTrackerCustom": {
+        "AddCustomJs": "Egyéni JavaScript-kód hozzáadása a piwik.js fájlhoz",
+        "CustomJsAppliesToAllSites": "Az itt hozzáadott kód a globális JavaScript-követőfájlban tárolódik, ezért minden webhelyén betöltődik. Ha csak egyetlen webhelyhez szeretne JavaScriptet hozzáadni, inkább egy Egyéni HTML-címke használatát javasoljuk a Tag Managerben.",
+        "DirectoryOrFileNotWritable": "Egyéni JavaScript hozzáadásához a(z) %1$s könyvtárnak vagy a(z) %2$s fájlnak írhatónak kell lennie.",
+        "FileNotWritable": "Egyéni JavaScript hozzáadásához a(z) %1$s fájlnak írhatónak kell lennie.",
+        "JsTrackerCustom": "Egyéni JavaScript-követő"
+    }
+}
