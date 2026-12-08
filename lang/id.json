@@ -1,6 +1,7 @@
 {
     "JsTrackerCustom": {
         "AddCustomJs": "Menambahkan kode JavaScript khusus ke piwik.js Anda",
+        "CustomJsAppliesToAllSites": "Kode yang Anda tambahkan di sini disimpan di berkas pelacak JavaScript global sehingga dimuat untuk semua situs Anda. Jika Anda ingin menambahkan JavaScript hanya untuk satu situs, sebaiknya gunakan tag HTML Khusus di Pengelola Tag.",
         "DirectoryOrFileNotWritable": "Untuk dapat menambahkan JavaScript khusus, direktori %1$s harus dapat ditulis atau berkas %2$s harus dapat ditulis.",
         "FileNotWritable": "Untuk dapat menambahkan JavaScript khusus, berkas %1$s harus dapat ditulis.",
         "JsTrackerCustom": "Pelacak JS Khusus"
