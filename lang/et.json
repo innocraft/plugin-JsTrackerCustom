@@ -1,1 +1,9 @@
-{}
+{
+    "JsTrackerCustom": {
+        "AddCustomJs": "Lisa oma piwik.js-faili kohandatud JavaScripti koodi",
+        "CustomJsAppliesToAllSites": "Siia lisatud kood salvestatakse üldisesse JavaScripti jälgimisfaili ja laaditakse seetõttu kõigil sinu veebilehtedel. Kui soovid lisada JavaScripti ainult ühele veebilehele, soovitame kasutada sildihalduris kohandatud HTML-i silti.",
+        "DirectoryOrFileNotWritable": "Kohandatud JavaScripti lisamiseks peab kaust %1$s või fail %2$s olema kirjutatav.",
+        "FileNotWritable": "Kohandatud JavaScripti lisamiseks peab fail %1$s olema kirjutatav.",
+        "JsTrackerCustom": "Kohandatud jälgimise JavaScript"
+    }
+}
