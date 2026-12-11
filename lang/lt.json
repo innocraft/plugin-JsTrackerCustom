@@ -1,1 +1,9 @@
-{}
+{
+    "JsTrackerCustom": {
+        "AddCustomJs": "Pridėkite pasirinktinį JavaScript kodą į savo piwik.js",
+        "CustomJsAppliesToAllSites": "Čia pridėtas kodas saugomas bendrame JavaScript sekimo priemonės faile, todėl įkeliamas visose jūsų svetainėse. Jei norite pridėti JavaScript kodą tik vienai svetainei, rekomenduojame vietoj to naudoti pasirinktinę HTML žymelę Tag Manager.",
+        "DirectoryOrFileNotWritable": "Kad būtų galima pridėti pasirinktinį JavaScript kodą, turi būti leidžiama rašyti į katalogą %1$s arba failą %2$s.",
+        "FileNotWritable": "Kad būtų galima pridėti pasirinktinį JavaScript kodą, turi būti leidžiama rašyti į failą %1$s.",
+        "JsTrackerCustom": "Pasirinktinis sekimo priemonės JS"
+    }
+}
