@@ -1,6 +1,7 @@
 {
     "JsTrackerCustom": {
         "AddCustomJs": "Dodaj niestandardowy kod JavaScript do Twojego piwik.js",
+        "CustomJsAppliesToAllSites": "Kod dodany tutaj jest zapisywany w globalnym pliku skryptu śledzącego JavaScript, dlatego jest ładowany dla wszystkich Twoich serwisów. Jeśli chcesz dodać JavaScript tylko do jednego serwisu, zalecamy zamiast tego użycie niestandardowego tagu HTML w Tag Manager.",
         "DirectoryOrFileNotWritable": "Aby móc dodać własny kod JavaScript, katalog %1$s musi być zapisywalny lub plik %2$s musi być zapisywalny.",
         "FileNotWritable": "Aby móc dodać niestandardowy kod JavaScript, plik %1$s musi być zapisywalny.",
         "JsTrackerCustom": "Niestandardowy moduł śledzący JS"

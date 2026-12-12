@@ -1,1 +1,9 @@
-{}
+{
+    "JsTrackerCustom": {
+        "AddCustomJs": "Pievienojiet pielāgotu JavaScript kodu savai piwik.js datnei",
+        "CustomJsAppliesToAllSites": "Šeit pievienotais kods tiek glabāts globālajā JavaScript uzskaites datnē un tādēļ tiek ielādēts visās jūsu vietnēs. Ja vēlaties pievienot JavaScript tikai vienai vietnei, iesakām tā vietā izmantot pielāgotu HTML tagu Tag Manager.",
+        "DirectoryOrFileNotWritable": "Lai varētu pievienot pielāgotu JavaScript, direktorijai %1$s vai datnei %2$s jābūt rakstāmai.",
+        "FileNotWritable": "Lai varētu pievienot pielāgotu JavaScript, datnei %1$s jābūt rakstāmai.",
+        "JsTrackerCustom": "Pielāgots JS uzskaites kods"
+    }
+}
