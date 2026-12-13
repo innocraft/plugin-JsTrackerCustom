@@ -1,1 +1,9 @@
-{}
+{
+    "JsTrackerCustom": {
+        "AddCustomJs": "Żid kodiċi JavaScript personalizzat mal-piwik.js tiegħek",
+        "CustomJsAppliesToAllSites": "Il-kodiċi li żżid hawn jinħażen fil-fajl globali tat-traċċatur JavaScript u għalhekk jitgħabba għas-siti kollha tiegħek. Jekk trid iżżid JavaScript għal sit wieħed biss, nirrakkomandaw li minflok tuża tag HTML Personalizzat f'Tag Manager.",
+        "DirectoryOrFileNotWritable": "Biex tkun tista' żżid JavaScript personalizzat, id-direttorju %1$s irid ikun jista' jinkiteb fih jew il-fajl %2$s irid ikun jista' jinkiteb fih.",
+        "FileNotWritable": "Biex tkun tista' żżid JavaScript personalizzat, il-fajl %1$s irid ikun jista' jinkiteb fih.",
+        "JsTrackerCustom": "JS Personalizzat tat-Traċċatur"
+    }
+}
