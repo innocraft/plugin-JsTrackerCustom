@@ -1,6 +1,7 @@
 {
     "JsTrackerCustom": {
         "AddCustomJs": "Dodaj prilagođeni JavaScript kod u svoju piwik.js datoteku",
+        "CustomJsAppliesToAllSites": "Kod koji ovdje dodate pohranjuje se u globalnu JavaScript datoteku za praćenje i stoga se učitava za sva vaša web-mjesta. Ako želite dodati JavaScript samo za jedno web-mjesto, preporučujemo upotrebu prilagođene HTML oznake u upravljaču oznaka.",
         "DirectoryOrFileNotWritable": "Za dodavanje prilagođenog JavaScripta direktorij %1$s ili datoteka %2$s moraju dozvoliti pisanje.",
         "FileNotWritable": "Za dodavanje prilagođenog JavaScripta datoteka %1$s mora dozvoliti pisanje.",
         "JsTrackerCustom": "Prilogođeni JavaScript sustav praćenja"
