@@ -1,1 +1,9 @@
-{}
+{
+    "JsTrackerCustom": {
+        "AddCustomJs": "Lisää mukautettua JavaScript-koodia piwik.js-tiedostoosi",
+        "CustomJsAppliesToAllSites": "Tähän lisäämäsi koodi tallennetaan yleiseen JavaScript-seurantakooditiedostoon, joten se ladataan kaikilla sivustoillasi. Jos haluat lisätä JavaScriptiä vain yhdelle sivustolle, suosittelemme käyttämään sen sijaan Tag Managerin Mukautettu HTML -tagia.",
+        "DirectoryOrFileNotWritable": "Jotta voit lisätä mukautettua JavaScriptiä, hakemiston %1$s tai tiedoston %2$s on oltava kirjoitettavissa.",
+        "FileNotWritable": "Jotta voit lisätä mukautettua JavaScriptiä, tiedoston %1$s on oltava kirjoitettavissa.",
+        "JsTrackerCustom": "Mukautettu JavaScript-seurantakoodi"
+    }
+}
