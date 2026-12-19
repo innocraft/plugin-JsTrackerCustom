@@ -1,1 +1,9 @@
-{}
+{
+    "JsTrackerCustom": {
+        "AddCustomJs": "Pridať vlastný kód JavaScript do súboru piwik.js",
+        "CustomJsAppliesToAllSites": "Kód, ktorý sem pridáte, sa uloží do globálneho sledovacieho súboru JavaScript, a preto sa načíta pre všetky vaše weby. Ak chcete pridať JavaScript iba pre jeden web, odporúčame použiť značku Vlastné HTML v Tag Manager.",
+        "DirectoryOrFileNotWritable": "Ak chcete pridať vlastný kód JavaScript, musí byť povolený zápis do priečinka %1$s alebo do súboru %2$s.",
+        "FileNotWritable": "Ak chcete pridať vlastný kód JavaScript, musí byť povolený zápis do súboru %1$s.",
+        "JsTrackerCustom": "Vlastný sledovací kód JS"
+    }
+}
