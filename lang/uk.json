@@ -1,6 +1,7 @@
 {
     "JsTrackerCustom": {
         "AddCustomJs": "Додайте власний код JavaScript у свій piwik.js",
+        "CustomJsAppliesToAllSites": "Доданий тут код зберігається в глобальному файлі JavaScript-трекера, тому завантажується для всіх ваших сайтів. Якщо потрібно додати JavaScript лише для одного сайту, рекомендуємо натомість використати теґ користувацького HTML у Менеджері теґів.",
         "DirectoryOrFileNotWritable": "Щоб мати можливість додавати власний JavaScript, для запису повинен бути доступним каталог %1$s або файл %2$s.",
         "FileNotWritable": "Щоб мати можливість додати власний JavaScript, файл %1$s має бути доступним для запису.",
         "JsTrackerCustom": "Custom Tracker JS"

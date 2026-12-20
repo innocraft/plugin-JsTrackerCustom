@@ -1,1 +1,9 @@
-{}
+{
+    "JsTrackerCustom": {
+        "AddCustomJs": "Dodajte kodo JavaScript po meri v piwik.js",
+        "CustomJsAppliesToAllSites": "Koda, ki jo dodate tukaj, se shrani v globalno datoteko sledilnika JavaScript in se zato naloži za vsa spletna mesta. Če želite JavaScript dodati samo za eno spletno mesto, priporočamo uporabo oznake HTML po meri v Tag Manager.",
+        "DirectoryOrFileNotWritable": "Za dodajanje kode JavaScript po meri mora biti imenik %1$s ali datoteka %2$s zapisljiva.",
+        "FileNotWritable": "Za dodajanje kode JavaScript po meri mora biti datoteka %1$s zapisljiva.",
+        "JsTrackerCustom": "JavaScript sledilnika po meri"
+    }
+}
