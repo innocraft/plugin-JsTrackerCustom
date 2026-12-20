@@ -1,1 +1,9 @@
-{}
+{
+    "JsTrackerCustom": {
+        "AddCustomJs": "Bættu sérsniðnum JavaScript kóða við piwik.js",
+        "CustomJsAppliesToAllSites": "Kóðinn sem þú bætir við hér er geymdur í almennu JavaScript rakningarskránni og er því hlaðinn fyrir alla vefina þína. Ef þú vilt bæta við JavaScript fyrir aðeins einn vef mælum við frekar með því að nota merkið Sérsniðið HTML í Tag Manager.",
+        "DirectoryOrFileNotWritable": "Til að hægt sé að bæta við sérsniðnum JavaScript kóða þarf að vera hægt að skrifa í möppuna %1$s eða í skrána %2$s.",
+        "FileNotWritable": "Til að hægt sé að bæta við sérsniðnum JavaScript kóða þarf að vera hægt að skrifa í skrána %1$s.",
+        "JsTrackerCustom": "Sérsniðinn JS rakningarkóði"
+    }
+}
