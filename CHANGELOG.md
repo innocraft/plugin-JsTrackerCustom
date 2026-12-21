@@ -1,5 +1,8 @@
 ## Changelog
 
+__6.0.8__
+* Updated translations
+
 __6.0.7__ - 2026-12-21
 * Updated translations
 
