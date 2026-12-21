@@ -1,1 +1,9 @@
-{}
+{
+    "JsTrackerCustom": {
+        "AddCustomJs": "افزودن کد JavaScript سفارشی به piwik.js شما",
+        "CustomJsAppliesToAllSites": "کدی که در اینجا اضافه می‌کنید در فایل سراسری ردیاب JavaScript ذخیره می‌شود و در نتیجه برای همهٔ سایت‌های شما بارگیری می‌شود. اگر می‌خواهید JavaScript را فقط به یک سایت اضافه کنید، توصیه می‌کنیم به‌جای این روش از برچسب HTML سفارشی در Tag Manager استفاده کنید.",
+        "DirectoryOrFileNotWritable": "برای افزودن JavaScript سفارشی، پوشهٔ %1$s یا فایل %2$s باید قابل‌نوشتن باشد.",
+        "FileNotWritable": "برای افزودن JavaScript سفارشی، فایل %1$s باید قابل‌نوشتن باشد.",
+        "JsTrackerCustom": "JavaScript سفارشی ردیاب"
+    }
+}
