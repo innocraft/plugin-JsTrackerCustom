@@ -1,6 +1,7 @@
 {
     "JsTrackerCustom": {
         "AddCustomJs": "Gehitu JavaScript pertsonalizatua zure piwik.js fitxategiari",
+        "CustomJsAppliesToAllSites": "Hemen gehitzen duzun kodea JavaScript aztarnariaren fitxategi globalean gordetzen da, eta, beraz, zure gune guztietarako kargatzen da. JavaScript gune baterako soilik gehitu nahi baduzu, horren ordez Tag Manager-en HTML pertsonalizatuaren etiketa bat erabiltzea gomendatzen dugu.",
         "DirectoryOrFileNotWritable": "JavaScript pertsonalizatua gehitu ahal izateko, %1$s direktorioak edo %2$s fitxategiak idazteko baimenak izan behar ditu.",
         "FileNotWritable": "JavaScript pertsonalizatua gehitu ahal izateko, %1$s fitxategiak idazteko baimenak izan behar ditu.",
         "JsTrackerCustom": "JS jarraipen pertsonalizatua"
