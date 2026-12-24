@@ -1,1 +1,9 @@
-{}
+{
+    "JsTrackerCustom": {
+        "AddCustomJs": "Engada código JavaScript personalizado ao seu piwik.js",
+        "CustomJsAppliesToAllSites": "O código que engada aquí gárdase no ficheiro global do rastrexador de JavaScript e, polo tanto, cárgase en todos os seus sitios. Se quere engadir JavaScript só para un sitio, recomendamos usar no seu lugar unha etiqueta HTML personalizada no Xestor de etiquetas.",
+        "DirectoryOrFileNotWritable": "Para poder engadir JavaScript personalizado, débese poder escribir no directorio %1$s ou no ficheiro %2$s.",
+        "FileNotWritable": "Para poder engadir JavaScript personalizado, débese poder escribir no ficheiro %1$s.",
+        "JsTrackerCustom": "JS do rastrexador personalizado"
+    }
+}

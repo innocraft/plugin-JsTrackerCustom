@@ -1,6 +1,7 @@
 {
     "JsTrackerCustom": {
         "AddCustomJs": "Afegiu codi JavaScript personalitzat al vostre piwik.js",
+        "CustomJsAppliesToAllSites": "El codi que afegiu aquí s'emmagatzema al fitxer global del rastrejador JavaScript i, per tant, es carrega a tots els vostres llocs. Si voleu afegir JavaScript només a un lloc, us recomanem que utilitzeu una etiqueta HTML personalitzat al Gestor d'etiquetes.",
         "DirectoryOrFileNotWritable": "Per poder afegir JavaScript personalitzat, el directori %1$s ha de tenir permisos d'escriptura o el fitxer %2$s s'ha de poder desar.",
         "FileNotWritable": "Per poder afegir JavaScript personalitzat, el fitxer %1$s s'ha de poder escriure.",
         "JsTrackerCustom": "Seguiment personalitzat JS"
